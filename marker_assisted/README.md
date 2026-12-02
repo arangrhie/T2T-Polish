@@ -1,7 +1,7 @@
 # Marker assisted read filtering
 
 ## Requires
-* [meryl-1.3](https://github.com/marbl/meryl)
+* [meryl-1.3](https://github.com/marbl/meryl) or higher, v1.4.2 recommended
 * python 2.7.3 or higher
 * java
 * samtools
